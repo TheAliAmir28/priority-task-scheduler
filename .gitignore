@@ -1,0 +1,217 @@
+# Compiled Object files
+*.o
+*.obj
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+benchmark_heaps
+benchmark_heaps.exe
+scheduler_demo
+scheduler_demo.exe
+driver
+driver.exe
+tests
+tests.exe
+mytest
+mytest.exe
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# CMake
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles
+CMakeScripts
+Testing
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+# Build directories
+build/
+Build/
+BUILD/
+out/
+bin/
+obj/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+
+# JetBrains IDEs (CLion, IntelliJ)
+.idea/
+cmake-build-*/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.cproject
+.project
+.settings/
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Backup files
+*.bak
+*.swp
+*.swo
+*~
+*.orig
+*.tmp
+
+# Log files
+*.log
+
+# Temporary benchmark output (if you want to regenerate)
+# Uncomment if you don't want to commit benchmark results
+# benchmark_results.csv
+
+# Core dumps
+core
+core.*
+
+# Python (if you add Python scripts for visualization later)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Documentation build artifacts
+docs/_build/
+docs/.doctrees/
+*.pdf
+*.aux
+*.toc
+
+# Package files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Test coverage
+*.gcov
+*.gcda
+*.gcno
+coverage/
+*.coverage
+
+# Valgrind
+*.valgrind
+vgcore.*
+
+# Address Sanitizer
+*.asan
+
+# Performance profiling
+*.perf
+perf.data
+perf.data.old
+*.prof
+gmon.out
+
+# Custom ignore patterns
+# Add your own patterns below this line
